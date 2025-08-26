@@ -1,0 +1,154 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: #ffffff;
+  color: #333;
+}
+
+/* ===== LOGIN PAGE ===== */
+#loginPage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.login-box {
+  background: rgba(0, 0, 0, 0.05);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 320px;
+  color: black;
+}
+.login-box h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+.login-box input {
+  width: 90%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.login-box button:hover {
+  transform: scale(1.05);
+}
+#errorMsg {
+  color: red;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+/* ===== PORTFOLIO ===== */
+#portfolio {
+  display: none;
+  min-height: 100vh;
+}
+header {
+  background: #f1f1f1;
+  padding: 30px;
+  text-align: center;
+  border-bottom: 2px solid #ddd;
+}
+header h1 {
+  margin: 0;
+  font-size: 36px;
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+header p {
+  margin: 5px 0;
+  font-size: 16px;
+  color: #444;
+}
+nav {
+  margin-top: 10px;
+}
+nav a {
+  color: #dd2476;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: black;
+}
+
+.intro {
+  text-align: center;
+  margin: 40px 0;
+}
+.intro img {
+  width: 180px;
+  height: auto;
+  border-radius: 50%;
+  border: 4px solid #ff4b2b;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.section {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  text-align: center;
+}
+h2 {
+  color: #dd2476;
+  margin-bottom: 10px;
+}
+.section p {
+  color: #333;
+  line-height: 1.6;
+}
+a {
+  color: #dd2476;
+}
+
+/* ===== CONTACT FORM ===== */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+.contact-form input, .contact-form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+.contact-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(to right, #ff512f, #dd2476);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact-form button:hover {
+  transform: scale(1.05);
+}
